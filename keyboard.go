@@ -1,4 +1,4 @@
-// package keyboards reads user input from keyboard
+// Package keyboards reads user input from keyboard
 package keyboard
 
 import (
